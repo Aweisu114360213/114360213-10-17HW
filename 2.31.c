@@ -1,7 +1,7 @@
 #include <stdio.h>
 
+int a;
 int main() {
-    int a;
 
     printf("Number\tSquare\tCube\n");
 

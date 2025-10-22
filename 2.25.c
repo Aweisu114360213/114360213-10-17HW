@@ -2,9 +2,6 @@
 
 int main(void) 
 {
-
-
-
     printf(" S     SSSSSSSS\n");
     printf("S      S      S\n");
     printf("S      S      S\n");

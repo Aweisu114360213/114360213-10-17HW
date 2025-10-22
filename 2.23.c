@@ -8,7 +8,6 @@ int main(void)
     printf("Enter three integers: ");
     scanf("%d %d %d", &a, &b, &c);
 
-    // 安砞材计琌程籔程
     largest = a;
     smallest = a;
 
