@@ -1,0 +1,25 @@
+#include <stdio.h>
+
+int main(void) 
+{
+    int a, b, c;
+    int largest, smallest;
+
+    printf("Enter three integers: ");
+    scanf("%d %d %d", &a, &b, &c);
+
+    // 安砞材计琌程籔程
+    largest = a;
+    smallest = a;
+
+    if (b > largest) largest = b;
+    if (c > largest) largest = c;
+
+    if (b < smallest) smallest = b;
+    if (c < smallest) smallest = c;
+
+    printf("Largest is %d\n", largest);
+    printf("Smallest is %d\n", smallest);
+
+    return 0;
+}
